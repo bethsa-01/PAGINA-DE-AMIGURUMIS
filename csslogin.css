@@ -1,0 +1,89 @@
+.con{
+
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+    border-radius: 15px;
+}
+.con1{
+    border: 3px solid black;
+    margin: 130px;
+    width: 540px;
+    border-width: 3px;
+    height: auto;
+    padding: 20px;
+
+
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+    
+    border-radius: 15px;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+@font-face {
+    font-family: 'Poppins';
+    src: url('Poppins-SemiBold.ttf') format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'DMSans';
+    src: url('DMSans-VariableFont_opsz\,wght.ttf') format('woff');
+    font-weight: bold;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'PoppinsLight';
+    src: url('Poppins-ExtraLight.ttf') format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+.campo{
+    border-radius: 5px;
+    border: 3px solid #ececec;
+    background-color: #ececec;
+    margin-left: 90px;
+    width: 320px;
+    height: 38px;
+    margin-bottom: 30px;
+}
+.enviar{
+    width: 170px;
+    height: 60px;
+    border-radius: 10px;
+    border: 0px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    background-color: #5ce1e6;
+    color: white;
+    font-family: Poppins;
+
+}
+nav{
+    border: 3px solid rgb(255, 255, 255);
+    height: 62px;
+    width: 100%;
+}
+body{
+    display: flex;
+    flex-direction: column;
+
+}
+.otroxd{
+    font-size: 17px;
+    margin-bottom: 30px;
+    color: #8f8e8e;
+     font-family: DMSans;
+}

@@ -1,0 +1,125 @@
+
+@font-face {
+    font-family: 'Poppins';
+    src: url('Poppins-SemiBold.ttf') format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'DMSans';
+    src: url('DMSans-VariableFont_opsz\,wght.ttf') format('woff');
+    font-weight: bold;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'HKGrotesk';
+    src: url('HKGrotesk-Bold.otf') format('woff');
+    font-weight: bold;
+    font-style: normal;
+}
+body{
+    background-image: url("ImagenesAmigurumis/backgroundhomepage.jpg");
+    background-repeat: no-repeat;
+    background-position-y: -565px;
+    background-size: cover;
+    display: flex;
+    background-attachment: fixed;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+}
+nav{
+    margin: 0;
+    padding: 0;
+    background-color: #5ce1e6;
+    height: 62px;
+    width: 100%;
+}
+
+.titulo{
+    border: 2px solid black;
+    border-style: dashed;
+    background-color: #5ce1e6;
+    opacity: 75%;
+    font-family: DMSans;
+    height: 55px;
+    width: 385px;
+    margin-top: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 40px;
+}
+.container-fluid{    
+    display: flex;          /* activa Flexbox */
+    flex-direction: column; /* 👈 esto pone los hijos en vertical */
+    background-color: white;
+    width: 100%;
+}
+.d-block{
+    height: 130px;
+    width: 130px;
+    border-radius: 50%;
+}
+.carousel-inner {
+    margin-top: 0;
+    margin-left: 20px;
+    padding: 50px; /* 👈 aumenta o reduce el valor para más/menos separación */
+}
+.btn{
+    width: 100px;
+    height: 100px;
+}
+img{
+    
+}
+.grupo{
+    size: 20px;
+    font-family: HKGrotesk;
+}
+.formatoparrafo{
+    margin-left: 20px;
+    width: 100px;
+    text-align: center;
+    text-decoration: none; /* quita el subrayado */
+    color: inherit;        /* hereda el color del elemento padre */
+    cursor: pointer;       /* opcional: mantiene el cursor de mano */
+}
+.contim{
+    transition: transform 0.4s ease; /* suaviza el zoom */
+
+}
+.zoom{
+    transform: scale(1.2);
+}
+.enviar{
+    width: 170px;
+    height: 60px;
+    border-radius: 10px;
+    border: 0px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    background-color: #5ce1e6;
+    color: white;
+    font-family: Poppins;
+
+}
+/* Enlaces sin azul y sin subrayado */
+.carousel-inner a.sinazulito,
+.carousel-inner a.sinazulito p {
+    color: black !important;
+    text-decoration: none !important;
+    cursor: pointer;
+}
+
+/* Mantener igual al pasar el mouse */
+.carousel-inner a.sinazulito:hover,
+.carousel-inner a.sinazulito:hover p {
+    color: black !important;
+    text-decoration: none !important;
+}
